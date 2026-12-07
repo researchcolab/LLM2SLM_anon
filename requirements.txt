@@ -1,0 +1,15 @@
+# Teacher: Tree-of-Thought generation (DeepSeek via OpenAI-compatible API)
+openai>=1.40.0
+numpy>=1.24.0
+sympy>=1.12
+
+# Student: fine-tuning and evaluation
+# Install a CUDA-enabled torch build for your platform if you train or evaluate
+# locally: https://pytorch.org/get-started/locally/
+torch>=2.1.0
+transformers>=4.40.0
+datasets>=2.16.0
+accelerate>=0.26.0
+
+# Shared
+tqdm>=4.66.0

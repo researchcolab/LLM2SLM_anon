@@ -1,0 +1,62 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+eggs/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fine-tuned models and checkpoints (large; regenerate with train_qwen05.py)
+qwen05*/
+qwen05_*/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+runs/
+wandb/
+mlruns/
+
+# Hugging Face / torch caches
+.cache/
+huggingface/
+*.lock
+
+# Teacher runtime artifacts (committed trees live under data/)
+log_folder/
+raw_tree/
+
+# Linearizer scratch
+flagged_v2.txt
+
+# OS / editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*~
