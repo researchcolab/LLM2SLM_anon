@@ -125,7 +125,7 @@ Puzzle-level 90/10 train/val split (`SEED=42`). Completions are trained with pro
 python src/student/train_qwen05.py
 ```
 
-Clean-only ablation: same hyperparameters, different JSONL. The notebook `src/student/train_qwen05_clean_only.ipynb` is the 500-puzzle version of that ablation; for 900-puzzle clean-only, point `JSONL_PATH` at `data/training/900/training_data_augmented_1_to_900_cleanonly_v2.jsonl`.
+Clean-only ablation: same hyperparameters, different JSONL. The notebook `src/student/train_qwen05_clean_only.ipynb` is the 500-puzzle version of that ablation; for 900-puzzle clean-only, point `JSONL_PATH` at `data/training/900/training_data_augmented_1_to_900_cleanonly_v2.jsonl`. Since the hyperparameters are the same, just editing the training data file with the desired one also works; the notebook code adjusts the step size depending on the data volume
 
 ---
 
