@@ -2,15 +2,13 @@
   <img src="https://img.shields.io/badge/python-3.10%2B-blue?style=flat-square&logo=python&logoColor=white" alt="Python 3.10+"/>
   <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License"/>
   <img src="https://img.shields.io/badge/task-Game%20of%2024-blueviolet?style=flat-square" alt="Task"/>
-  <img src="https://img.shields.io/badge/Colab-T4%20GPU-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Colab"/>
+  <img src="https://img.shields.io/badge/GPU-8%E2%80%9314%2B%20GB%20VRAM-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="Consumer GPU, 8-14+ GB VRAM"/>
   <img src="https://img.shields.io/badge/paper-under%20review-lightgrey?style=flat-square" alt="Paper"/>
 </p>
 
 Implementation of the Tree-of-Thoughts teacher, linearizer and small-language-model student for the paper:
 
 ### Distilling Tree-of-Thought Reasoning into Small Language Models via Prompt-Guided Imitation
-
-<sub>Anonymous submission. Author names and affiliations are withheld for double-blind review.</sub>
 
 <p align="center">
   <img src="assets/pipeline.svg" alt="Animated overview: a ToT teacher searches a tree, a linearizer flattens it into one trace, and a small student learns to reason with backtracking in one pass" width="100%"/>
@@ -163,7 +161,7 @@ src/
   student/                       Train and evaluate Qwen2.5-0.5B
   analysis/                      Seed aggregation and failure categories
 results/                         Greedy, sampled, training logs, failure tables
-archive/                         Earlier teacher variants (not required to reproduce)
+archive/                         Earlier teacher and student model variants (not required to reproduce)
 ```
 
 ## Getting Started
@@ -176,7 +174,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt    # plus a CUDA build of torch if you have a GPU
 ```
 
-On Google Colab, mount Drive first so results survive session resets:
+If you run on Google Colab instead of a local GPU, mount Drive first so results survive session resets:
 
 ```python
 from google.colab import drive
