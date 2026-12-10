@@ -168,7 +168,7 @@ archive/                         Earlier teacher variants (not required to repro
 
 ## Getting Started
 
-**Requirements:** Python 3.10+ and an API key for DeepSeek (or any OpenAI-compatible API) if you want to regenerate teacher trees. The teacher stage needs no GPU; a free Colab **T4 GPU** is enough to fine-tune the student.
+**Requirements:** Python 3.10+ and an API key for DeepSeek (or any OpenAI-compatible API) if you want to regenerate teacher trees. The teacher stage needs no GPU; a free Colab **T4 GPU** is enough to fine-tune the student, though a consumer-grade GPU with VRAM 8–14+ GB is preferred and used in our research.
 
 ```bash
 python -m venv .venv
